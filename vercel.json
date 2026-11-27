@@ -3,7 +3,7 @@
   "cleanUrls": true,
   "functions": {
     "server.js": {
-      "includeFiles": "assets/**"
+      "includeFiles": "{assets/**,style.css,script.js}"
     }
   }
 }
