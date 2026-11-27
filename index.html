@@ -433,9 +433,10 @@ ul {
   margin-bottom: 0.75rem;
 }
 
-.highlight-text {
-  background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent-blue) 100%);
+.gradient-text {
+  background: linear-gradient(90deg, #ff0000, #ffffff);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -2700,7 +2701,7 @@ ul {
           <div class="timeline-card">
             <span class="timeline-year">2025 - SEKARANG</span>
             <h3 class="timeline-role">Junior Web & System Developer</h3>
-            <h4 class="timeline-company">PROJECT & LAB RISET KAMPUS</h4>
+            <h4 class="timeline-company">PROJECT</h4>
             <p class="timeline-desc">
               Mengembangkan prototipe aplikasi web terintegrasi untuk kebutuhan administrasi akademik dan inventaris digital. Berperan aktif dalam perancangan skema database, pembuatan antarmuka modern yang ramah pengguna, serta integrasi endpoint REST API.
             </p>
@@ -2715,25 +2716,7 @@ ul {
           </div>
         </div>
 
-        <!-- Timeline Item 3 -->
-        <div class="timeline-item right">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <span class="timeline-year">2024 - SEKARANG</span>
-            <h3 class="timeline-role">Freelance Web Developer & Tech Explorer</h3>
-            <h4 class="timeline-company">INDEPENDENT PROJECTS</h4>
-            <p class="timeline-desc">
-              Mengerjakan berbagai project pembuatan website portfolio, sistem katalog digital untuk UMKM daerah Gresik, eksplorasi framework modern, serta implementasi otomasi web dan integrasi asisten cerdas AI.
-            </p>
-            <div class="tech-pills">
-              <span>NODE.JS</span>
-              <span>EXPRESS</span>
-              <span>REST API</span>
-              <span>FIGMA</span>
-              <span>AI INTEGRATION</span>
-            </div>
-          </div>
-        </div>
+      
 
       </div>
     </div>
@@ -3021,12 +3004,12 @@ ul {
           <form id="contact-form" class="contact-form" onsubmit="handleContactSubmit(event)">
             <div class="form-group">
               <label for="name">NAME</label>
-              <input type="text" id="name" name="name" placeholder="John Doe" required>
+              <input type="text" id="name" name="name" placeholder="your name" required>
             </div>
 
             <div class="form-group">
               <label for="email">EMAIL</label>
-              <input type="email" id="email" name="email" placeholder="johndoe@example.com" required>
+              <input type="email" id="email" name="email" placeholder="youremail@example.com" required>
             </div>
 
             <div class="form-group">
