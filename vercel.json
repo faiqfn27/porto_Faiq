@@ -1,12 +1,6 @@
 {
   "version": 2,
   "cleanUrls": true,
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/index-modular.html"
-    }
-  ],
   "functions": {
     "server.js": {
       "includeFiles": "assets/**"
